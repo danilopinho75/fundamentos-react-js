@@ -1,0 +1,13 @@
+.container {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+}
+
+.container > span {
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 1rem;
+}
