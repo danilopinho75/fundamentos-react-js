@@ -4,10 +4,18 @@
   border: none;
   border-radius: 6px;
   color: white;
+  transition: background-color 0.4s, transform 0.4s;
+  cursor: pointer;
 }
 
 .container > span {
   font-weight: 500;
   color: #ffffff;
   font-size: 1rem;
+}
+
+.container:hover {
+  background-color: #115fb3;
+  transform: translateY(2px);
+  box-shadow: 0 6px 30px rgba(142, 58, 233, 0.2);
 }
